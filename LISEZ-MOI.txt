@@ -225,6 +225,10 @@ FICHIERS ET DOSSIERS
                          diaporama d'accueil (3 s, pause au survol),
                          filtres actualités (catégorie ou ancre),
                          formulaire de contact (ouverture de la messagerie)
+  assets/icons.js        Icônes SVG professionnelles (jeu Lucide, licence
+                         ISC) aux couleurs de la charte : vert, or et rouge.
+                         Elles remplacent les emojis dans les 11 pages ;
+                         sans JavaScript, les emojis d'origine restent visibles.
   assets/logo-zio1.png   Logo officiel (en-tête, pied de page, favicon)
   assets/logo-zio1-hd.png Logo officiel haute résolution (page Histoire)
   assets/maire-zio1.jpg  Photo officielle du Maire (portrait 4:5)
