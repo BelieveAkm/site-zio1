@@ -1,0 +1,351 @@
+﻿MAQUETTE — SITE OFFICIEL COMMUNE DE ZIO 1
+=========================================
+
+Fichier principal : index.html
+Ouverture : double-cliquez sur index.html (le site s'ouvre dans votre navigateur).
+
+Cette maquette s'inspire de la STRUCTURE du site de la Commune de Lacs 1
+(https://lacs1.mairie.tg/) : mêmes rubriques principales, mais contenu,
+textes et identité propres à Zio 1. Ce n'est pas une copie.
+
+LES 11 PAGES DU SITE
+--------------------
+  1. index.html              Accueil
+  2. histoire.html           Histoire, identité, armoiries et atouts
+  3. etat-civil.html         Naissance, mariage, décès, copies et certificats
+  4. actes.html              Actes administratifs, foncier et voirie
+  5. developpement.html      Vue d'ensemble, projets, partenariats et investissement
+  6. pdc.html                PDC 2023-2027 : synthèse complète du plan
+  7. investir.html           Investir à Zio 1 : atouts, secteurs et parcours
+  8. actualites.html         Communiqués, projets, événements, conseil municipal
+  9. medias.html             Médias : actualités, rubriques et photothèque
+ 10. bureau-du-citoyen.html  Bureau du Citoyen : missions, contact et formulaire
+ 11. contact.html            Coordonnées, formulaire et carte de localisation
+
+NAVIGATION (RUBRIQUES ET SOUS-RUBRIQUES)
+---------------------------------------
+Le menu reprend le principe du site de Lacs 1 : chaque grande rubrique
+ouvre un sous-menu. Sur ordinateur, le sous-menu apparaît au survol (et
+au clavier). Sur téléphone et tablette, le bouton « Menu » ouvre
+l'accordéon : un premier appui sur « Zio 1 », « Démarches »,
+« Développement », « Médias » ou « Contact » déploie la liste, un second
+appui suit le lien. La touche Échap ferme le menu et rend le focus au
+bouton.
+
+  ACCUEIL
+  ZIO 1
+    Notre cité        Histoire & origines · Armoiries & symboles ·
+                      Identité & atouts · Populations & potentialités
+    Gouvernance       Le Maire · Conseil municipal ·
+                      Décentralisation & élections ·
+                      Histoire administrative · Maires & administrateurs
+  DÉMARCHES
+    État civil        Toutes les démarches · Naissance · Mariage civil ·
+                      Déclaration de décès · Copies & certificats
+    Actes             Tous les actes · Légalisation & copies ·
+                      Résidence & domicile · Foncier & urbanisme ·
+                      Voirie & assainissement
+  DÉVELOPPEMENT
+    Plan              PDC 2023-2027 (page dédiée)
+    Projets           Tous les projets · Projets réalisés ·
+                      Projets en cours · Projets à venir
+    Coopération       Partenariat & coopération décentralisée
+    Investissement    Investir à Zio 1 (page dédiée)
+  MÉDIAS
+    Actualités        Toutes les actualités · Communiqués ·
+                      Progrès & initiatives · Événements
+    Galerie           Photothèque
+  CONTACT             La Mairie · Bureau du citoyen · Nous écrire ·
+                      Localisation & accès
+  BUREAU DU CITOYEN   (bouton vert et entrée du menu Contact)
+
+Chaque grande rubrique dispose de sa page. Les sous-rubriques renvoient
+aux sections correspondantes des onze pages (ancres #...). Les sous-rubriques
+« PDC 2023-2027 » et « Investir à Zio 1 » ouvrent des pages dédiées
+(pdc.html et investir.html). Les entrées
+« Communiqués », « Progrès & initiatives », « Événements », etc. du menu
+Médias appliquent directement le filtre correspondant sur la page
+Actualités. « Photothèque » mène à la galerie de la page Médias.
+Le bouton « Bureau du citoyen » mène à la page dédiée au BdC.
+
+CONTENU DE CHAQUE PAGE
+----------------------
+  ACCUEIL (index.html)
+  - Bandeau supérieur (adresse, e-mail, réseaux sociaux)
+  - En-tête avec le logo officiel et le menu
+  - Bannière d'accueil : diaporama de 5 photos (défilement automatique
+    toutes les 3 secondes, points de navigation) + boutons
+  - Accès rapide (État civil, Actes, Communiqués, Zio 1)
+  - Présentation de la commune (4 cartes)
+  - Mot du Maire (avec emplacement photo)
+  - Mission + chiffres clés
+  - Démarches & services (6 cartes)
+  - Actualités (3 cartes) et documents utiles
+  - Pied de page
+
+  HISTOIRE (histoire.html)
+  - Origines éwé de Tsévié : Notsè, Agokoli, Agbogbo, Gamé, Sri et Wenya,
+    Agbalipé, origine du nom « Ayia ne tse vie », fête Ayizan
+  - Histoire administrative : commune mixte (1952), premier responsable
+    togolais (1959), commune de plein exercice (1960)
+  - Tableau « Maires & administrateurs » : 24 mandats de 1952 à 2025
+    (administrateurs-maires, chefs de circonscription, présidents de
+    délégation spéciale, préfets, maires, député-maire) + maire depuis 2025
+  - Naissance de la Commune de Zio 1 (loi n° 2017-008), les 8 cantons
+  - Fiches interactives des 8 cantons : villages, priorités 2017 et carte
+    OpenStreetMap pour chaque canton (cliquer sur un nom de canton)
+  - Populations et potentialités (35 km de Lomé, 889 km², filières agricoles)
+  - Repères récents : élections de 2019, prise de fonctions du maire en 2025
+  - Coopération : jumelages, appui technique et institutionnel, projets
+    d'ONG, diaspora ; priorités du PDC 2023-2027 et cadre des conventions
+  - Atlas de 4 cartes : administrative, cantons, localisation
+    géographique et réseau de routes et pistes
+  - Signification des couleurs et du logo
+  - Identité & atouts (agriculture, commerce, culture, artisanat & carrières)
+
+  ÉTAT CIVIL (etat-civil.html)
+  - 6 services : naissance, mariage, décès, copies, reconnaissance, certificats
+  - Bandeau de deux photos du service d'état civil
+  - Pièces à fournir, coûts/délais indicatifs, étapes du mariage
+  - Rubriques dépliables pour les copies et certificats
+
+  ACTES ADMINISTRATIFS (actes.html)
+  - Légalisation, certificat de résidence, attestation de domicile, copie conforme
+  - Foncier & urbanisme (attestation d'occupation, autorisation de construire…)
+  - Voirie & assainissement avec procédure de signalement
+
+  DÉVELOPPEMENT (developpement.html)
+  - Ambition et priorités pour les huit cantons
+  - Résumé du Plan de Développement Communal et accès à la page PDC
+  - Projets réalisés, projets en cours et projets à venir (fiches d'exemple)
+  - Partenariat & coopération décentralisée : formes de coopération, étapes,
+    jumelage Tsévié–Parthenay (depuis 1990) présenté sous
+    « Jumelage entre collectivités », en bloc dépliable
+  - Investir à Zio 1 : résumé des secteurs porteurs et lien vers la page dédiée
+  - Appels à contribution (partenariat, investissement) vers le formulaire
+
+  PDC 2023-2027 (pdc.html)
+  - Fiche d'identité et chiffres clés : 5 018 650 000 FCFA, 4 programmes,
+    29 projets, 251 activités, 54,9 % du financement à mobiliser
+  - Résumé du document et démarche participative
+  - Atouts de la commune : position, population, terres, agriculture,
+    élevage/pêche, marchés/industries, finance, culture et tourisme
+  - 14 défis majeurs et 4 enjeux de développement
+  - Vision à 10 ans et 4 orientations stratégiques
+  - Objectifs global, stratégiques et spécifiques, résultats attendus
+  - Programmes et projets détaillés avec coûts (tableaux dépliables)
+  - Répartition annuelle et par programme du budget
+  - Sources de financement : autofinancement, État/FACT, à rechercher
+  - Évaluation annuelle, calendrier de pilotage, indicateurs et cibles
+  - Mise en œuvre : organes, instruments, conditions et mobilisation
+    des ressources
+
+  INVESTIR À ZIO 1 (investir.html)
+  - Position stratégique aux portes de Lomé (≈ 35 km) et fiche express
+  - Les quatre axes routiers : RN1, RN4, RN7 et RN34, et leurs opportunités
+  - Industries déjà implantées : SITRAPAT SA, Africa Plastic Technology, SOPROEM
+  - Agriculture diversifiée : riz, maïs, manioc, palmier à huile, ananas,
+    haricot, arachide, souchet, maraîchage ; transformation et chaînes de valeur
+  - Marchés structurants : Grand marché de Tsévié et marché d'Avéta
+  - Nouveau pôle résidentiel lié à l'expansion de Lomé
+  - Cadre stratégique du PDC 2023-2027 (5 018 650 000 FCFA, 4 programmes,
+    29 projets, 251 activités) avec lien vers la page PDC
+  - Parcours d'investisseur en 4 étapes et appel à projets vers le formulaire
+
+  ACTUALITÉS (actualites.html)
+  - 5 publications réelles reprises de la page Facebook officielle
+    (3 décembre, 4 novembre, 31 octobre, 26-30 octobre et 28 octobre 2026)
+  - Filtres par catégorie (Tout, Communiqués, Projets, Événements,
+    Conseil municipal) et liens « Lire sur Facebook »
+  - Bandeau « Le Conseil municipal en images » (3 photos)
+  - Bouton « Suivre sur Facebook » vers facebook.com/Communezio1
+
+  MÉDIAS (medias.html)
+  - Les 3 dernières actualités à la une
+  - Rubriques Communiqués, Progrès & initiatives et Événements
+    (accès direct aux filtres de la page Actualités)
+  - Photothèque : 13 photos de la commune et des publications Facebook
+  - Bouton « Suivre sur Facebook » et accès au formulaire de contact
+
+  BUREAU DU CITOYEN (bureau-du-citoyen.html)
+  - Qu'est-ce que le Bureau du Citoyen ? (définition officielle)
+  - Rôles et attributions : 7 missions de participation citoyenne
+  - Comment nous saisir : types de demandes et parcours en 3 étapes
+  - Coordonnées, horaires d'accueil et formulaire dédié au BdC
+  - Liens vers la mairie et les démarches
+
+  CONTACT (contact.html)
+  - Coordonnées et horaires, aperçu du Bureau du citoyen,
+    presse & communication
+  - Formulaire d'écriture et carte de localisation
+
+COULEURS
+--------
+La palette a été extraite directement du logo officiel de la commune
+(Logo_Commune de Zio1.png) :
+  - Vert  : #007040  (couleur principale : boutons, titres, liens)
+  - Or    : #FFC000  (accents, boutons d'action, soulignements)
+  - Rouge : #D00030  (badges, alertes, événements)
+  - Blanc et noir pour les fonds et les textes.
+
+Elles sont centralisées en haut de assets/style.css (bloc :root).
+Modifiez ces valeurs si les armoiries officielles évoluent.
+
+TYPOGRAPHIE
+-----------
+  - Grands titres (h1, h2) : Red Hat Display Black (900)
+  - Petits titres (h3, h4, titres de cartes et de blocs) : Red Hat Display
+    Bold (700)
+  - Textes courants : Source Sans 3 (400 à 700)
+Les deux familles sont chargées depuis Google Fonts ; une connexion
+Internet est donc nécessaire pour leur affichage. À défaut, le site
+utilise Segoe UI / la police système comme solution de repli.
+
+DESIGN, RESPONSIVE ET ACCESSIBILITÉ
+-----------------------------------
+  - Mise en page fluide, testée de 320 px (petits téléphones) à 1440 px
+    et au-delà ; points de rupture à 1120, 760, 560 et 420 px.
+  - Cartes, grilles et tableaux s'adaptent à la largeur ; les tableaux
+    larges du PDC défilent horizontalement au lieu de déborder.
+  - Menu mobile avec défilement interne si la liste dépasse l'écran,
+    fermeture par Échap et retour du focus au bouton « Menu ».
+  - Accessibilité : lien « Aller au contenu » en début de page, repères
+    ARIA sur le menu, contour de focus visible, contrastes renforcés et
+    icônes de réseaux sociaux en SVG avec libellés.
+  - Le diaporama de l'accueil se met en pause au survol.
+  - Feuille d'impression dédiée (menu et boutons masqués).
+  - Aucun débordement horizontal détecté sur les 11 pages entre 320 et
+    1440 px.
+
+FICHIERS ET DOSSIERS
+--------------------
+  assets/style.css       Feuille de style commune aux 11 pages
+  assets/main.js         Menu mobile et sous-menus (accordéon, ARIA,
+                         fermeture par Échap), année automatique,
+                         diaporama d'accueil (3 s, pause au survol),
+                         filtres actualités (catégorie ou ancre),
+                         formulaire de contact (ouverture de la messagerie)
+  assets/logo-zio1.png   Logo officiel (en-tête, pied de page, favicon)
+  assets/logo-zio1-hd.png Logo officiel haute résolution (page Histoire)
+  assets/maire-zio1.jpg  Photo officielle du Maire (portrait 4:5)
+  assets/hero-zio1.jpg   Photo de bannière (festival culturel)
+  assets/hero-aerial-roundabout.jpg, assets/hero-united-monument.jpg,
+  assets/hero-sunlit-market.jpg, assets/hero-zio1-town.jpg
+                         Photos du diaporama d'accueil (rond-point aérien,
+                         monument de l'Unité et du Progrès, marché,
+                         vue de la commune) — optimisées pour le web
+  assets/carte-zio1-administrative.jpg
+                         Carte administrative de la commune (page Histoire)
+  assets/carte-zio1-cantons.jpg
+                         Carte des huit cantons (page Histoire)
+  assets/carte-zio1-localisation.jpg
+                         Localisation géographique et situation administrative
+  assets/carte-zio1-routes.jpg
+                         Routes et pistes de la Commune de Zio 1
+  assets/photo-*.jpg     Photos d'illustration fournies par la commune :
+                         riz, manioc, ananas, marchés, culture, bus, travaux
+  assets/photo-etat-civil-1.jpg, photo-etat-civil-2.jpg
+                         Photos du service de l'état civil (page État civil)
+  assets/photo-conseil-1.jpg, photo-conseil-2.jpg, photo-conseil-3.jpg
+                         Photos du Conseil municipal (page Actualités)
+  assets/actu-*.jpg      Images des publications Facebook (actualités) :
+                         handicap, dialogue VSS, sports, foire, dialogue multi-acteurs
+  apercu.jpg             Capture complète de la page d'accueil
+  apercu-histoire.jpg, apercu-etat-civil.jpg, apercu-actes.jpg,
+  apercu-developpement.jpg, apercu-pdc.jpg, apercu-investir.jpg,
+  apercu-actualites.jpg, apercu-medias.jpg, apercu-bureau-du-citoyen.jpg,
+  apercu-contact.jpg     Aperçus des pages intérieures
+
+A COMPLÉTER / PERSONNALISER
+---------------------------
+  1. Valider les tarifs, délais et listes de pièces avec les services
+     d'état civil et des affaires administratives (tarifs à ajouter).
+  2. Mettre à jour les actualités au fil des publications Facebook
+     (les 5 articles actuels datent d'octobre-décembre 2026) et enrichir
+     la photothèque avec les nouvelles photos officielles.
+  3. Valider la synthèse du PDC 2023-2027 (montants, projets, indicateurs)
+     avec la mairie et le service de planification avant publication.
+  4. Compléter la liste officielle des projets réalisés, en cours et à venir
+     avec la mairie et ses partenaires.
+  5. Remplacer la carte indicative par la localisation exacte de la mairie.
+  6. Valider les textes des rubriques Médias (communiqués, progrès et
+     initiatives, événements) avec le service de communication.
+  7. Valider la page Bureau du Citoyen (définition, rôles et attributions,
+     types de demandes, parcours) avec le service compétent, et confirmer
+     les coordonnées et horaires d'accueil du guichet.
+  8. Valider la page « Investir à Zio 1 » (entreprises citées, filières,
+     chiffres du PDC et parcours d'investisseur) avec la mairie et le
+     service du développement économique avant publication.
+
+DONNÉES OFFICIELLES INTÉGRÉES
+-----------------------------
+  Maire        : Dr. ATATSI Ayawo
+  Adresse      : BP 57, Tsévié – Togo
+  Téléphone    : +228 71 15 71 14
+  E-mails      : communedezio1@gmail.com / tsevieville@yahoo.fr
+  Population   : 307 292 habitants
+  Superficie   : 889 km²
+  Cantons      : 08
+  Villages     : 136
+  Facebook     : https://www.facebook.com/Communezio1
+  TikTok       : https://www.tiktok.com/@commune_zio1
+  WhatsApp     : https://web.whatsapp.com/
+  YouTube      : https://www.youtube.com/@Zio1Commune
+
+L'historique de la page Histoire provient du document
+« HISTORIQUE DE LA COMMUNE DE ZIO 1.docx » fourni par la mairie.
+La liste des maires et administrateurs (1952-2025) provient du document
+« SEJOURS DES MAIRES.jpg » (Ministère de l'Administration territoriale,
+de la Décentralisation et de la Chefferie coutumière — Mairie de Tsévié).
+Le chiffre de population retenu est celui communiqué par la commune :
+307 292 habitants.
+La synthèse du PDC 2023-2027 (vision, atouts, défis, programmes, budgets,
+indicateurs, mise en œuvre) provient du document officiel
+« PDC 2023-2027.docx » fourni par la mairie. Les montants retenus sont ceux
+de la synthèse budgétaire du PDC.
+Les fiches cantonales (villages, priorités exprimées, équipements) s'appuient
+sur le « RAPPORT D'ETUDE ZIO.docx » (Rapport d'étude des besoins des
+populations – Préfecture du Zio, décembre 2017). Les taux cités sont ceux de
+l'étude ; le nombre officiel de 136 villages pour l'ensemble de la commune
+reste la référence. Les cartes cantonales utilisent OpenStreetMap et centrent
+le chef-lieu ou le village de référence ; elles n'affichent pas les limites
+administratives.
+La page Bureau du Citoyen s'appuie sur le document officiel « BDC.docx ».
+La page « Investir à Zio 1 » s'appuie sur le document officiel
+« POURQUOI INVESTIR DANS LA COMMUNE DE ZIO 1.docx », complété par les
+données du PDC 2023-2027.
+Les photos du diaporama d'accueil proviennent du dossier « USE OK »
+(Desktop\ZIO1\USE OK) fourni par la commune ; elles ont été converties
+en JPEG optimisés pour le web.
+
+FORMULAIRE DE CONTACT
+---------------------
+Le formulaire ne nécessite aucun serveur : à l'envoi, il ouvre le logiciel
+de messagerie du visiteur avec un message prérempli vers
+communedezio1@gmail.com. Pour recevoir les messages directement sur le site,
+il faudra un hébergement avec PHP ou un service de formulaire (Formspree…).
+
+CARTE DE LOCALISATION
+---------------------
+La carte de la page Contact et les cartes des cantons (page Histoire)
+utilisent OpenStreetMap : elles s'affichent avec une connexion Internet.
+Les autres visuels sont locaux et fonctionnent hors ligne.
+
+PUBLIER LE SITE (3 OPTIONS)
+---------------------------
+  A. Netlify Drop (gratuit, le plus simple) :
+     https://app.netlify.com/drop — glissez le dossier, le site est en ligne.
+  B. GitHub Pages (gratuit, pour un site vitrine) :
+     créez un dépôt, déposez les fichiers, activez Pages.
+  C. Hébergeur classique + nom de domaine :
+     ex. communedezio1.tg ou zio1.tg (à réserver auprès d'un registrar).
+
+IMPORTANT
+---------
+  - Ceci est une MAQUETTE statique : pas de base de données, pas d'espace
+    d'administration, pas de mise à jour automatique.
+  - Pour publier des communiqués chaque semaine sans toucher au code,
+    un site WordPress (comme Lacs 1) sera plus pratique : cette maquette
+    peut servir de référence graphique au prestataire.
+  - Les photos et textes définitifs doivent être validés par la Mairie
+    avant toute mise en ligne.
