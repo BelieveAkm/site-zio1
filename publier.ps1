@@ -2,6 +2,7 @@
 # Utilisation :  .\publier.ps1 "message de mise à jour"   (message facultatif)
 # Ou double-cliquez sur publier.bat
 $ErrorActionPreference = 'Stop'
+try { [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 } catch {}
 Set-Location (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $message = if ($args.Count -gt 0) { $args -join ' ' } else { 'Mise à jour du site' }
 
