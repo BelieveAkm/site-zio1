@@ -401,6 +401,15 @@ h2{font-size:clamp(27px,3.2vw,38px);margin:0 0 14px}
 .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
 .panel h3{margin-top:0;font-size:21px}
 .panel .small{font-size:14px;color:var(--muted)}
+.panel-green{background:var(--green);border-color:var(--green-dark)}
+.panel-green h3{color:#fff}
+.panel-green .info-table{background:transparent}
+.panel-green .info-table td{color:#fff;border-top-color:rgba(255,255,255,.22)}
+.panel-green .small{color:rgba(255,255,255,.85)}
+.panel-green .timeline:before{background:rgba(255,255,255,.3)}
+.panel-green .timeline li:before{background:var(--gold);border-color:var(--green);box-shadow:0 0 0 3px rgba(255,255,255,.25)}
+.panel-green .timeline .year{color:#fff}
+.panel-green .timeline p{color:rgba(255,255,255,.9)}
 
 /* Timeline */
 .timeline{position:relative;margin:0;padding:0 0 0 34px;list-style:none}
