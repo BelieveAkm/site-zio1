@@ -456,6 +456,12 @@ h2{font-size:clamp(27px,3.2vw,38px);margin:0 0 14px}
 .panel-green .cline strong{color:#fff}
 .panel-green .cline span,.panel-green .cline a{color:rgba(255,255,255,.9)}
 .panel-green .cline a:hover{color:var(--gold)}
+.panel-soft{background:var(--gold-soft);border-color:var(--gold)}
+.panel-soft h3{color:var(--green-deep)}
+.panel-soft p,.panel-soft li,.panel-soft strong{color:var(--green-dark)}
+.panel-soft .info-table td{color:var(--green-dark);border-top-color:rgba(0,82,46,.18)}
+.panel-soft .info-table tr:nth-child(even) td{background:rgba(255,192,0,.16)}
+.panel-soft .info-table th{background:rgba(255,192,0,.35);color:var(--green-deep)}
 
 /* Timeline */
 .timeline{position:relative;margin:0;padding:0 0 0 34px;list-style:none}
