@@ -180,6 +180,9 @@ section[id]{scroll-margin-top:92px}
 .to-top:hover{background:var(--gold);color:#241c00}
 .to-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 @media print{.to-top{display:none}}
+section[hidden]{display:none!important}
+.page-toc a.active{background:var(--green);color:#fff}
+.page-toc a.toc-all{background:var(--gold-soft);border-color:#ecd88f;color:#5f4a00}
 @media (prefers-reduced-motion: reduce){.hero .bg{transition:none}}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;font-size:13px;color:var(--gold);margin-bottom:16px}
 .eyebrow:before{content:"";width:34px;height:2px;background:var(--gold)}
