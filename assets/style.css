@@ -1,4 +1,17 @@
-﻿:root{
+@font-face{font-family:'Red Hat Display';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/red-hat-display-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Red Hat Display';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/red-hat-display-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Red Hat Display';font-style:normal;font-weight:900;font-display:swap;src:url('fonts/red-hat-display-900-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Red Hat Display';font-style:normal;font-weight:900;font-display:swap;src:url('fonts/red-hat-display-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/source-sans-3-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/source-sans-3-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/source-sans-3-500-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/source-sans-3-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/source-sans-3-600-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/source-sans-3-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/source-sans-3-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/source-sans-3-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+:root{
   --green:#007040; --green-dark:#00522e; --green-deep:#003d22; --green-soft:#e6f3ed;
   --gold:#ffc000; --gold-dark:#6b5100; --gold-soft:#fff6d8;
   --red:#d00030; --red-soft:#fde8ed;
@@ -144,6 +157,29 @@ nav > ul > li.has-sub > a .caret{position:absolute;right:12px;top:50%;margin-top
 .hero-dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.5);cursor:pointer;transition:background .2s,transform .2s}
 .hero-dots button:hover{background:#fff}
 .hero-dots button.is-active{background:var(--gold);transform:scale(1.2)}
+.hero-pause{position:absolute;left:24px;bottom:22px;z-index:3;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:rgba(0,32,19,.45);color:#fff;display:grid;place-items:center;cursor:pointer;transition:.2s}
+.hero-pause:hover{background:var(--gold);color:#241c00}
+.hero-pause svg{width:14px;height:14px;fill:currentColor}
+.hero-pause .i-play{display:none}
+.hero-pause[aria-pressed="true"] .i-pause{display:none}
+.hero-pause[aria-pressed="true"] .i-play{display:block}
+.hero-pause[hidden]{display:none}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);margin:4px 0 16px;line-height:1.5}
+.consent input{margin-top:3px;flex:0 0 auto}
+.consent a{color:var(--green);font-weight:600}
+.foot-bottom a{color:#cfe3d8;text-decoration:none}
+.foot-bottom a:hover{color:var(--gold);text-decoration:underline}
+.page-toc{background:#fff;border-bottom:1px solid var(--line);padding:14px 0}
+.page-toc ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0}
+.page-toc a{display:inline-block;padding:5px 12px;border-radius:20px;background:var(--green-soft);color:var(--green-dark);font-size:13px;font-weight:600;text-decoration:none;border:1px solid rgba(0,112,64,.12)}
+.page-toc a:hover{background:var(--green);color:#fff}
+.page-toc-title{font-family:var(--font-title);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted)}
+section[id]{scroll-margin-top:92px}
+.to-top{position:fixed;right:20px;bottom:20px;z-index:90;width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 8px 18px rgba(0,60,35,.25);opacity:0;visibility:hidden;transform:translateY(8px);transition:.2s;text-decoration:none}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--gold);color:#241c00}
+.to-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media print{.to-top{display:none}}
 @media (prefers-reduced-motion: reduce){.hero .bg{transition:none}}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;font-size:13px;color:var(--gold);margin-bottom:16px}
 .eyebrow:before{content:"";width:34px;height:2px;background:var(--gold)}
@@ -171,7 +207,7 @@ nav > ul > li.has-sub > a .caret{position:absolute;right:12px;top:50%;margin-top
 .quick:last-child{border-right:0}
 .quick:hover{background:var(--green-soft)}
 .qicon{width:46px;height:46px;border-radius:10px;background:var(--green-soft);color:var(--green);display:grid;place-items:center;font-size:20px;flex:0 0 auto}
-.quick h3{margin:0 0 4px;font-size:17px;color:var(--green-dark);font-family:var(--font-title);font-weight:700}
+.quick h2{margin:0 0 4px;font-size:17px;color:var(--green-dark);font-family:var(--font-title);font-weight:700}
 .quick p{margin:0;font-size:14px;color:var(--muted);line-height:1.5}
 
 /* ---------- Sections ---------- */
@@ -403,7 +439,7 @@ details.doc .body ul{margin:10px 0 0;padding-left:20px}
 /* Contact */
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 .contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px}
-.contact-card h3{margin:0 0 14px;font-size:21px}
+.contact-card h2{margin:0 0 14px;font-size:21px}
 .cline{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #edf2ef}
 .cline:last-child{border-bottom:0;padding-bottom:0}
 .cline .ic{width:36px;height:36px;background:var(--green-soft);color:var(--green);border-radius:8px;display:grid;place-items:center;flex:0 0 auto;font-weight:700}
@@ -426,7 +462,7 @@ details.doc .body ul{margin:10px 0 0;padding-left:20px}
 /* Footer */
 footer{background:#0e2a1d;color:#d4e2da;padding:56px 0 0}
 .foot-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr 1fr;gap:36px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.12)}
-footer h4{margin:0 0 16px;color:#fff;font-size:16px;font-family:var(--font-title)}
+footer h2{margin:0 0 16px;color:#fff;font-size:16px;font-family:var(--font-title)}
 footer p{margin:0 0 12px;font-size:15px;color:#c6d8ce}
 footer ul{list-style:none;margin:0;padding:0}
 footer li{margin-bottom:10px}

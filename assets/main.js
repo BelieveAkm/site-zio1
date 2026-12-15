@@ -118,8 +118,17 @@
     if (timer) { window.clearInterval(timer); timer = null; }
   }
 
+  var pauseBtn = document.querySelector('.hero-pause');
+  var manualPaused = false;
+
+  function updatePauseBtn() {
+    if (!pauseBtn) { return; }
+    pauseBtn.setAttribute('aria-pressed', manualPaused ? 'true' : 'false');
+    pauseBtn.setAttribute('aria-label', manualPaused ? 'Lire le diaporama' : 'Mettre le diaporama en pause');
+  }
+
   function start() {
-    if (reduce || timer) { return; }
+    if (reduce || manualPaused || timer) { return; }
     timer = window.setInterval(function () { show(current + 1); }, 3000);
   }
 
@@ -134,6 +143,16 @@
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) { stop(); } else { start(); }
   });
+
+  if (pauseBtn) {
+    if (reduce) { pauseBtn.hidden = true; }
+    pauseBtn.addEventListener('click', function () {
+      manualPaused = !manualPaused;
+      if (manualPaused) { stop(); } else { start(); }
+      updatePauseBtn();
+    });
+    updatePauseBtn();
+  }
 
   // Pause au survol, reprise à la sortie
   var hero = document.querySelector('.hero');
@@ -318,6 +337,19 @@
   if (location.hash === '#jumelage-parthenay') { setOpen(true); }
 })();
 
+// Bouton « Haut de page » : apparaît après défilement
+(function () {
+  var btn = document.createElement('a');
+  btn.href = '#contenu';
+  btn.className = 'to-top';
+  btn.setAttribute('aria-label', 'Revenir en haut de la page');
+  btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+  document.body.appendChild(btn);
+  function onScroll() { btn.classList.toggle('show', window.scrollY > 600); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+
 // Formulaire de contact : ouvre le logiciel de messagerie (pas de serveur requis)
 (function () {
   var form = document.getElementById('contactForm');
@@ -336,7 +368,7 @@
       encodeURIComponent('[Site] ' + objet) + '&body=' + corps;
     var status = document.getElementById('formStatus');
     if (status) {
-      status.textContent = 'Merci ! Votre logiciel de messagerie va s\'ouvrir avec le message prérempli.';
+      status.innerHTML = 'Merci ! Votre logiciel de messagerie va s\'ouvrir avec le message prérempli. S\'il ne s\'ouvre pas, écrivez directement à <a href="mailto:communedezio1@gmail.com">communedezio1@gmail.com</a>.';
     }
   });
 })();

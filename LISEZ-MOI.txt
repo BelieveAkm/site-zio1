@@ -349,3 +349,28 @@ IMPORTANT
     peut servir de référence graphique au prestataire.
   - Les photos et textes définitifs doivent être validés par la Mairie
     avant toute mise en ligne.
+
+MISE À JOUR DÉCEMBRE 2026
+------------------------
+  - Jumelage Tsévié–Parthenay : texte officiel intégré dans Développement,
+    « Formes de coopération possibles » > « Jumelage entre collectivités »
+    (bloc dépliable, sans image).
+  - Sous-rubriques : sommaire « Sur cette page » en haut de chaque page
+    concernée, et bouton « Haut de page » flottant pendant le défilement.
+  - Accessibilité / conformité : hiérarchie des titres corrigée, ARIA
+    valide, panneaux des cantons conformes, emojis masqués aux lecteurs
+    d'écran, bouton pause du diaporama. Validation W3C : 0 erreur sur
+    13 pages.
+  - Polices hébergées localement (assets/fonts/) : plus aucune dépendance
+    à Google Fonts.
+  - Partage : balises Open Graph (aperçu lors de l'envoi du lien) et
+    données structurées JSON-LD sur l'accueil.
+  - Exploitation : robots.txt, sitemap.xml et page 404 ajoutés.
+  - Cadre légal : pages mentions-legales.html et donnees-personnelles.html,
+    liens en pied de page, case de consentement dans les formulaires.
+  - Performances : photos recompressées ; les 11 captures apercu-*.jpg
+    (inutilisées) ont été déplacées hors du dossier publié, vers
+    Documents\Site_Zio1_apercus.
+  - Lien WhatsApp générique retiré (aucun canal officiel renseigné).
+  - Le lien de publication actuel est provisoire :
+    https://believeakm.github.io/site-zio1/ (GitHub Pages).

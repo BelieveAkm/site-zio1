@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://believeakm.github.io/site-zio1/sitemap.xml
