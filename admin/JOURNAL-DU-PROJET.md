@@ -80,6 +80,8 @@
 8. XAMPP + WordPress + thème Zio 1 + import des contenus + extensions.
 9. Agrandissement du menu, correction du retour à la ligne du menu (bouton CTA), nouveau slogan,
    photos dans Origines.
+10. Réorganisation des photos d'illustration : la procession et la cérémonie des pots en
+   flammes passent en tête du récit des origines (site statique et WordPress).
 
 ## 5. PROCHAINE ÉTAPE
 
