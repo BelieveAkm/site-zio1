@@ -352,14 +352,6 @@ IMPORTANT
 
 MISE À JOUR DÉCEMBRE 2026
 ------------------------
-  - Sous-rubriques : sur le modèle du site de la Commune d'Agoè-Nyivé 5,
-    chaque entrée du menu dispose désormais de sa propre page (19 pages
-    créées : armoiries-symboles, economie-atouts, decentralisation-elections,
-    maires-administrateurs, cooperation, populations-potentialites,
-    naissance-zio1, carte-situation, actes-foncier, actes-voirie, projets,
-    projets-realises, projets-en-cours, projets-a-venir, partenariats,
-    phototheque, le-maire, conseil-municipal, nous-ecrire). Les grandes
-    rubriques servent de sommaires avec cartes. Le site compte 33 pages.
   - Jumelage Tsévié–Parthenay : texte officiel intégré dans Développement,
     « Formes de coopération possibles » > « Jumelage entre collectivités »
     (bloc dépliable, sans image).

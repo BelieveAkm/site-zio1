@@ -350,54 +350,6 @@
   onScroll();
 })();
 
-// Sous-rubriques : afficher uniquement la section ouverte (deep links #ancre)
-(function () {
-  var main = document.getElementById('contenu');
-  var toc = document.querySelector('.page-toc');
-  if (!main || !toc) { return; }
-  var sections = Array.prototype.slice.call(main.querySelectorAll('section[id]'));
-  if (sections.length < 2) { return; }
-  var links = Array.prototype.slice.call(toc.querySelectorAll('a[href^="#"]'));
-
-  function sectionFor(hash) {
-    var el = hash ? document.getElementById(hash.replace('#', '')) : null;
-    if (!el || !main.contains(el)) { return null; }
-    return el.closest ? el.closest('section') : null;
-  }
-
-  function showAll() {
-    sections.forEach(function (s) { s.hidden = false; });
-    links.forEach(function (a) { a.classList.remove('active'); });
-  }
-
-  function apply(hash) {
-    var target = sectionFor(hash);
-    if (!target) { showAll(); return; }
-    sections.forEach(function (s) { s.hidden = (s !== target); });
-    links.forEach(function (a) {
-      a.classList.toggle('active', a.getAttribute('href') === '#' + target.id);
-    });
-  }
-
-  var li = document.createElement('li');
-  var all = document.createElement('a');
-  all.href = '#contenu';
-  all.textContent = 'Tout afficher';
-  all.className = 'toc-all';
-  li.appendChild(all);
-  toc.querySelector('ul').appendChild(li);
-  all.addEventListener('click', function (e) {
-    e.preventDefault();
-    if (history.replaceState) {
-      try { history.replaceState(null, '', location.pathname + location.search); } catch (err) {}
-    }
-    showAll();
-  });
-
-  window.addEventListener('hashchange', function () { apply(location.hash); });
-  apply(location.hash);
-})();
-
 // Formulaire de contact : ouvre le logiciel de messagerie (pas de serveur requis)
 (function () {
   var form = document.getElementById('contactForm');
