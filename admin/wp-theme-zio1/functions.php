@@ -58,7 +58,14 @@ function zio1_menu() {
 	foreach ( $by_parent[0] as $item ) {
 		$children = isset( $by_parent[ $item->ID ] ) ? $by_parent[ $item->ID ] : array();
 		echo $children ? '<li class="has-sub">' : '<li>';
-		echo '<a href="' . esc_url( $item->url ) . '"' . ( $children ? ' aria-haspopup="true" aria-expanded="false"' : '' ) . '>';
+		$classes = array_filter(
+			(array) $item->classes,
+			function ( $class ) {
+				return $class && 0 !== strpos( $class, 'menu-item' );
+			}
+		);
+		$class_attr = $classes ? ' class="' . esc_attr( implode( ' ', $classes ) ) . '"' : '';
+		echo '<a' . $class_attr . ' href="' . esc_url( $item->url ) . '"' . ( $children ? ' aria-haspopup="true" aria-expanded="false"' : '' ) . '>';
 		echo '<span class="menu-label">' . esc_html( $item->title ) . '</span>';
 		if ( $item->description ) {
 			echo '<span class="menu-desc">' . esc_html( $item->description ) . '</span>';
