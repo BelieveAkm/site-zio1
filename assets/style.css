@@ -116,6 +116,12 @@ nav > ul > li.has-sub > a .caret{position:absolute;right:12px;top:50%;margin-top
   .brand .tag{font-size:10px;letter-spacing:1.2px}
   .navwrap{gap:12px}
 }
+@media (min-width:1321px){
+  nav ul{gap:1px}
+  nav > ul > li > a{padding:8px 11px}
+  nav > ul > li.has-sub > a{padding-right:24px}
+  .nav-cta{padding:8px 14px!important}
+}
 @media (max-width:1120px){
   nav .submenu{display:none;margin:0 0 8px 14px;padding:2px 0 6px 10px;border-left:3px solid var(--gold)}
   nav .has-sub.open > .submenu{display:block}
